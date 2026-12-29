@@ -1,0 +1,344 @@
+﻿MARCADOR 3.5   ·   Inventario y botín para Path of Exile 2
+Windows 10 y 11   ·   Gótico imperial   ·   Actualización visual
+
+INICIO SIN VENTANA NEGRA
+
+1. Cierra la versión anterior del Marcador. Extrae el ZIP completo en una
+   carpeta nueva. Haz doble clic en «Iniciar.pyw» o en «Iniciar» si Windows
+   oculta las extensiones. Conserva la carpeta marcador junto al lanzador,
+   incluida su subcarpeta arte. No abras a la vez dos versiones.
+   Si falla la asociación de Python, «Inicio alternativo.cmd» inicia Python
+   sin consola. El intérprete de comandos puede asomarse un instante.
+2. Sigue usando el filtro que te funcionaba en la 3.4. Tanto Marc-Orden
+   como Marc-Contraste se mantienen iguales. Puedes conservar tu calibración.
+3. En General, revisa la lectura del suelo, la tecla que ya abre tu mochila
+   y la visualización. El teclado es la opción inicial. El ratón es
+   experimental. Se recuperan las preferencias guardadas por la 3.4.
+4. Pulsa «Activar», vuelve a PoE 2 y abre la mochila una vez. Si ya estaba
+   abierta o elegiste «Solo Ctrl + F8», aparta el cursor y pulsa Ctrl + F8.
+   Si falta el ajuste, pulsa «Cómo calibrar» en General. El dibujo muestra
+   las esquinas de las 12 × 5 casillas que debes señalar.
+5. Con Alt + Tab puedes volver a Marcador y ajustar el aspecto. Si quieres
+   cambiar entre Teclado y Ratón, o la tecla de inventario, cierra Marcador
+   y vuelve a abrirlo antes de cambiar la opción. Los visores «Ver mapa»
+   y «Ver suelo» permiten consultar la última lectura sin tocar el juego.
+
+ASPECTO DE LAS MARCAS
+
+• «Gótico imperial» es la plantilla de fábrica. Cada pieza marcada tiene
+  un marco propio de oro antiguo, esquinas con hojas y una estrella de cinco
+  puntas. Los objetos que se tocan conservan los cuatro lados de cada marco.
+  El centro queda transparente y la capa deja pasar los clics.
+• En Apariencia, pulsa «Crear copia» para personalizar. Cambiar un ajuste
+  también selecciona la copia. Hay una copia personal y el original está
+  protegido. Puedes alternarlos con «Usar original» y «Usar mi copia».
+• Ajusta el tamaño de estrella, grosor del marco, intensidad del oro y
+  adornos. «Mostrar» permite elegir «Marco y estrella», «Solo estrella» o
+  «Solo marco». La espada muestra el mismo dibujo que se usa en la mochila.
+  El tamaño final depende de la calibración y del espacio de cada pieza.
+• Pulsa «Aplicar» para guardar. «Restaurar diseño» y después «Aplicar»
+  recuperan el aspecto inicial y apagan el aviso de botín. Tu copia sigue
+  disponible. La calibración, los números, las posiciones, las marcas,
+  la lectura, la tecla y el modo de visualización se conservan.
+• «Reiniciar mapa» está en Atajos y pide confirmación. Borra la memoria
+  del equipo y la mochila. No hace falta usarlo para cambiar el diseño.
+
+AVISOS DE BOTÍN
+
+La opción inicial es «Desactivado». Puedes cambiarla en Apariencia.
+
+• Desactivado. La cola de lecturas sigue funcionando sin aviso en pantalla.
+• Minimalista. «3  ·  ★ 1» significa tres lecturas en el lote y una con
+  calidad o engarces. Una lectura con ambas propiedades cuenta una vez.
+• Completo. Muestra hasta cuatro lecturas, las medidas disponibles y los
+  totales de todo el lote. Si el lector local ya reconoce un nombre se
+  muestra en su fila. En caso contrario verás la propiedad de la etiqueta.
+  Los nombres recibidos mientras el aviso sigue visible pueden completar
+  esa fila. El recuento refleja lecturas pendientes de comprobar.
+• Ajusta el tamaño del 60 % al 140 % con el deslizador. Empieza en el 80 %.
+  «Posición y duración» permite ver un ejemplo ampliado, elegir una esquina
+  y fijar 1,2, 2,1, 3,5 o 5 segundos. De fábrica aparece arriba a la izquierda
+  cuando lo activas. La última lectura renueva el tiempo del aviso.
+• Elige «Aplicar». El ejemplo usa datos ficticios. El formato del aviso
+  no modifica la detección, el filtro ni el número de lecturas.
+
+VISUALIZACIÓN
+
+• Inmersivo. Oculta el contador y los mensajes normales durante el juego.
+  Conserva las marcas y la guía para calibrar.
+• Normal. Muestra las marcas, los mensajes de revisión y el aviso elegido.
+• Desarrollador. Añade el visor al abrir la mochila. Ctrl + F1 cambia entre
+  inventario virtual y mapa del suelo. Ctrl + F2 muestra u oculta el visor.
+  Las piezas equipadas se indican solo en el visor. Los ajustes «Solo marco»
+  y «Solo estrella» se aplican sobre la mochila del juego.
+• Puedes usar Tab y Mayús + Tab para navegar, Intro para elegir y Esc
+  para volver. En los selectores y el deslizador funcionan las flechas.
+
+PRUEBA VISUAL EN PARTIDA
+
+1. Activa Marcador y abre la mochila. Coloca dos piezas marcadas una junto
+   a otra y lleva una hasta una esquina. Cada pieza debe conservar su propio
+   marco y una estrella. Si usas Teclado, revisa con Ctrl + F8 al mover.
+2. Equipa una de ellas. Con Ctrl + F2 verifica en el visor que conserva el
+   número. En el juego solo debe verse la marca de la que queda en la mochila.
+   Al desequiparla debe volver a verse su marca sobre la pieza.
+3. Prueba Alt + Tab y regresa al juego. Comprueba también el cierre con Esc
+   y con Espacio. No deben quedar dibujos sobre otras ventanas.
+4. En Apariencia elige Minimalista y pulsa Aplicar. Recoge tres piezas con
+   una especial en medio. Si se leen las tres etiquetas, espera «3 · ★ 1».
+   Abre la mochila y comprueba la ubicación de la especial. Puedes dejar
+   otra vez el aviso desactivado sin perder las marcas.
+
+CÓMO RECOGER
+
+• Teclado. Apunta al centro de cada etiqueta y pulsa Ctrl + F7 antes de
+  recogerla tú. Esa pulsación registra una lectura. Usa Ctrl + F8 o abre
+  la mochila para revisar los cambios. No se observan gestos de ratón.
+• Ratón, experimental. Haz clic izquierdo en el nombre de la pieza. En este
+  modo Ctrl + F7 permite probar el nombre sin añadirlo a las recogidas.
+  Mantener pulsado el botón no registra varios clics. Consulta los límites
+  y la advertencia de GGG al final del documento.
+• Al recoger varias piezas seguidas se conserva el orden de las lecturas.
+  El aviso opcional se configura en Apariencia.
+  Abre la mochila para comparar el lote con las nuevas casillas.
+• La misma estrella indica calidad, engarces o ambas propiedades.
+  El equipo solo lleva estrellas dentro del visor. En el juego se dibujan
+  sobre las piezas de la mochila.
+
+PRUEBA ADICIONAL DE LECTURA DEL SUELO
+
+No sueltes piezas valiosas. Puedes usar objetos baratos que encuentres
+durante la partida. Deja espacio libre en la mochila.
+
+1. Abre y cierra la mochila una vez. Busca tres etiquetas cercanas. Si es
+   posible elige dos normales y una con borde amarillo, rosa o celeste.
+   Recógelas a tu ritmo, dejando la especial en segundo lugar. Apunta al
+   nombre, no a la ficha grande. En Teclado usa Ctrl + F7 en cada nombre.
+2. Abre la mochila. Busca la estrella en la pieza especial. Pulsa Ctrl + F1.
+   Busca las tres lecturas del mismo lote. La número 02 debe mostrar la
+   propiedad y el rango de casillas de la segunda pieza. La más reciente
+   aparece arriba. Si hubo una pila, puede no haber ocupado otra casilla.
+3. Repite con otro grupo moviendo al personaje entre pulsaciones. Las
+   etiquetas pueden cambiar de sitio. Comprueba que una vecina visible
+   que no hayas pulsado no se haya sumado al lote. Si aparecen dos objetos
+   iguales, el número de estrellas debe corresponder a las piezas ubicadas.
+4. Vuelve al inventario virtual con Ctrl + F1. En Ratón, quítate unos
+   guantes y sostenlos un momento antes de dejarlos en la mochila. El lector
+   de suelo debe seguir con el mismo número de clics. Revisa las casillas,
+   el identificador y la estrella al dejarlos y volverlos a equipar.
+5. Si falta una marca, guarda primero una captura del mapa del suelo con la
+   mochila. Luego apunta a la pieza y pulsa Ctrl + F8 una vez. Indica si
+   cambió algo, qué modo y filtro usabas y en qué orden recogiste. Si
+   puedes, adjunta también el grupo de etiquetas antes del clic fallido.
+   Evita Ctrl + F11 en estas pruebas porque reinicia las marcas y el lote.
+
+MAPA DEL SUELO
+
+• Cada pulsación permitida utiliza un único recorte. El esquema dibuja
+  las etiquetas reconocidas en la última zona examinada. No es una vista
+  en directo de toda la zona. La posición que hubo en otra lectura solo
+  sirve de ayuda si las letras y las señales actuales son compatibles.
+• Se comparan los trazos del nombre, el color del marco y el fondo. Si el
+  nombre cambia de sitio se intenta reconocer de nuevo. Si falta un lado
+  se examinan los demás. Cuando una parte del texto está tapada, los
+  vecinos pueden orientar la búsqueda. Solo se encola la etiqueta señalada.
+• Windows intenta leer el nombre en segundo plano, localmente. En el modo
+  desarrollador los nombres pulsados tienen prioridad sobre los vecinos.
+  Si el reconocimiento de texto (OCR) tarda,
+  falta un idioma o la imagen no se entiende, aparece «Etiqueta» y un número.
+  El dibujo del nombre puede seguir siendo útil. El número de etiqueta
+  describe una referencia visual y el de pieza identifica el objeto en la
+  mochila. Dos piezas distintas pueden compartir el mismo nombre.
+• Si falta la medida, el Marcador prueba las dimensiones posibles. Una
+  categoría clara como «cetro» puede acotar las medidas del catálogo si
+  encajan todas las casillas del lote. Un nombre, una palabra como
+  «superior» o el color de rareza de las letras no conceden una estrella.
+• El orden de clics es una pista. Si dos piezas miden lo mismo, un engarce
+  visible o un icono que ya se ha asociado al nombre ayudan a comprobar el
+  orden. La columna «Mochila» indica la posición al revisar ese lote.
+  Para ver la posición después de mover una pieza, consulta «Ver mapa».
+• La ventana «Ver suelo» conserva las últimas 50 lecturas de la sesión.
+  Cada fila indica el lote y la posición en ese lote. Selecciona una fila
+  para ver el nombre completo, la fuente y el número de pieza, si se conoce.
+  «Más recientes» y «Anteriores» permiten cambiar de página.
+
+SI FALLA LA LECTURA DEL SUELO
+
+• «Falta referencia» pide una lectura de mochila. Ábrela, aparta el cursor
+  de las piezas y pulsa Ctrl + F8. Vuelve a cerrarla.
+• «Clic sin borde legible» indica que llegó el clic y faltaron pruebas del
+  cartel. También ocurre al pulsar en el escenario. Comprueba el filtro.
+  Si el nombre ha desaparecido por completo antes de la lectura, el
+  Marcador no puede deducir qué has recogido solo por su posición anterior.
+• «En cola» cuenta lecturas a la espera de la mochila. «Clics recibidos»
+  cuenta pulsaciones que llegaron al lector de suelo. Los gestos de mano
+  y equipo reconocidos quedan fuera. «Sin etiqueta» incluye clics de combate.
+• «Ubicada» significa que se ha encontrado una posición compatible con la
+  lectura. «Nombre dudoso» indica que se puede ubicar la estrella pero hay
+  más de una lectura compatible. «Por confirmar» indica que faltan pruebas.
+  «Pila» puede significar que aumentó una pila que ya estaba en la mochila.
+• Si abriste demasiado pronto o el OCR terminó más tarde, aparta el cursor
+  y pulsa Ctrl + F8 sin mover objetos. Si hay una pieza concreta dudosa,
+  señálala con el fondo verde visible y pulsa Ctrl + F8. Comprueba la ficha
+  antes de vender, reciclar o soltar cualquier pieza.
+
+FILTRO OPCIONAL DE CONTRASTE
+
+Marc-Orden.filter permanece igual. Marc-Contraste.filter mantiene las reglas,
+los colores del borde, las letras, los efectos y las estrellas del minimapa.
+Añade fondos opacos con un segundo código de tamaño y propiedad. Puede
+ayudar si se pierde el borde fino. La lectura del fondo exacto puede fallar
+con cambios de color, resaltados del propio juego o filtros de pantalla.
+
+Para probarlo, abre la carpeta de filtros desde PoE 2, copia allí únicamente
+Marc-Contraste.filter, actualiza la lista y selecciónalo. Repite la prueba
+de las tres piezas. Para volver, selecciona de nuevo Marc-Orden. El Marcador
+reconoce ambos filtros sin cambiar opciones. No instala ni sustituye filtros.
+
+CÓMO LEER EL VISOR
+
+• Arriba se muestran 15 espacios del equipo visible. La raya indica un
+  hueco detectado vacío y «?» un espacio aún sin verificar. Las miniaturas
+  laterales del otro conjunto de armas no se cuentan como piezas nuevas.
+  En las manos el espacio visible admite varias dimensiones. El tamaño real
+  puede necesitar una lectura de la pieza en la mochila.
+• Abajo se muestran las 12 columnas A–L y las cinco filas de la mochila.
+  Las dos zonas tienen sus propios recuentos de estrellas. El número es un
+  identificador local. El tamaño se indica en columnas × filas.
+• Una estrella dorada identifica calidad desde el 1 %, engarces, ambas
+  propiedades o una corrección manual. Una pieza recibe una sola estrella.
+  En el juego las marcas elegidas se dibujan únicamente en la mochila.
+• El borde continuo indica una ubicación respaldada por una selección,
+  una etiqueta, un engarce delimitado o un traslado. El borde discontinuo
+  indica que la distribución aún es estimada. Una selección o el hueco que
+  aparece al levantar una pieza permite corregir las estimaciones.
+• La confianza se refiere a los límites y la posición. Alta indica que se
+  ha delimitado la pieza. Media indica que hay indicios visuales. Baja
+  significa que falta información. La confianza no demuestra calidad.
+• Si ves un borde naranja discontinuo, la pieza está por confirmar. En el
+  visor puede conservar su estrella junto al número. «1 + 1 pend.» indica
+  una marca situada y otra que espera confirmación. En el juego se evita
+  dibujar una estrella donde aún no se ha podido comprobar el destino.
+• «MANO» identifica la pieza que se está moviendo. Si sustituyes una
+  pieza, la anterior puede quedarse en la mano. Mientras la posición sea
+  dudosa, el visor puede indicar «?» o un traslado pendiente. La siguiente
+  lectura compatible completa la operación. Las piezas idénticas sin
+  pruebas de movimiento pueden conservar su último orden conocido.
+• Cambia con Alt + Tab a Marcador y pulsa «Ver mapa». Haz clic en una pieza
+  de la mochila o del equipo para ver su número, posición y propiedad.
+  «Ver historial» muestra los últimos cinco cambios de la sesión. Puedes
+  volver a las últimas seis etiquetas. Esta ventana no lee el escritorio.
+  El visor sobre el juego deja pasar todos los clics.
+• Cuando se pierde el foco se ocultan las marcas. Al volver a la misma
+  ventana se recupera la última vista válida sin leer otras aplicaciones.
+  Si el cambio interrumpió un gesto, revisa con Ctrl + F8.
+
+GUARDADO Y RECUPERACIÓN
+
+%LOCALAPPDATA%\MarcClic\apariencia.json guarda la configuración visual
+por separado cuando la personalizas. No contiene mapas, nombres ni capturas.
+%LOCALAPPDATA%\MarcClic\calibracion.json conserva la geometría y los
+promedios de dos franjas decorativas. Se mantiene el formato anterior.
+%LOCALAPPDATA%\MarcClic\inventario.json guarda el último mapa estable,
+las propiedades, las posiciones, los números, referencias visuales reducidas
+y las preferencias de tecla, ratón y visor. Se usa una escritura temporal
+y se sustituye el archivo al terminar. No se guardan capturas ni pulsaciones.
+Las operaciones incompletas no sustituyen el último mapa estable.
+El historial de movimientos y las etiquetas pendientes duran una sesión.
+Los nombres del suelo, las referencias temporales de texto y los recortes
+para el OCR no se escriben en disco. Se comparan hasta 40 referencias de
+etiquetas durante cinco segundos como máximo sin verlas de nuevo. Al
+cambiar de ventana o terminar un lote se separa la escena del siguiente
+clic. El último esquema sigue visible en «Ver suelo». Las asociaciones
+temporales de nombre y dibujo de mochila se limitan a 32 y dos minutos
+de uso, dentro de la sesión. Al cerrar Marcador se descartan.
+Tras una salida observada, se conservan hasta 24 referencias recientes
+durante un máximo de diez revisiones, solo en memoria. Si vuelves a recoger
+una pieza y coinciden la etiqueta, el tamaño y un dibujo único, se puede
+recuperar su número. La nueva etiqueta indica la propiedad del objeto.
+Si el mapa anterior contenía solo fragmentos, la pieza entera puede recibir
+un número nuevo al reconstruirse por primera vez.
+
+Al volver a abrir, la aplicación comprueba cada dibujo antes de recuperar
+su número. Si una ficha tapa la primera lectura, despeja la mochila y pulsa
+Ctrl + F8. Se guarda un único mapa local. El programa no conoce tu cuenta
+ni el nombre de tu personaje. Si cambias de personaje puedes usar «Reiniciar
+mapa». Dos piezas con dibujo idéntico pueden ser indistinguibles si se
+intercambian con el programa cerrado.
+
+ATAJOS
+
+I o F3              Tecla configurada para revisar al abrir y cerrar.
+Esc y Espacio       Comprobar el cierre junto a la tecla configurada.
+Ctrl + F1           Alternar suelo e inventario con la mochila abierta.
+Ctrl + F2           Mostrar u ocultar el visor de desarrollador.
+Ctrl + F5           Esquina superior izquierda de las 12 × 5 casillas.
+Ctrl + F6           Esquina inferior derecha. Guardar la calibración.
+Ctrl + F7           Teclado registra la etiqueta. Ratón la prueba sin anotarla.
+Ctrl + F8           Revisar el mapa o la ficha de la pieza señalada.
+Ctrl + Mayús + F8   Añadir una marca manual en una pieza delimitada.
+Ctrl + F9           Mostrar u ocultar la capa de marcas.
+Ctrl + F10          Retirar una marca sin borrar la pieza.
+Ctrl + F11          Ajustar la cuadrícula y reiniciar el mapa y las marcas.
+
+Si la pieza está en el equipo, la corrección solo se ve en el visor. Al
+desequiparla, una marca confirmada puede reaparecer en la mochila. Las
+marcas manuales reflejan tu decisión y no prueban una propiedad del juego.
+
+CUANDO HAYA DUDAS
+
+• Para leer calidad, señala una sola pieza con su ficha en español, sin
+  comparación de objetos, y pulsa Ctrl + F8. La selección verde ayuda a
+  medir la pieza. El color verde en sí no concede una estrella. Si no se vio
+  nunca la ficha, el nombre filtrado ni un engarce reconocible, la calidad
+  de una pieza que ya llevabas puesta puede quedar sin confirmar.
+• En un lote, «3 etiquetas · 1 con ★ · 1 ubicada» indica lo que se leyó
+  y cuántas marcas se pudieron situar. Las lecturas no son el número de
+  objetos recogidos. Una misma pieza no se duplica por repetir un clic.
+• Si faltan casillas de un lote, aparta el cursor y pulsa Ctrl + F8 en
+  diez segundos sin mover ni recoger nada más. Si hay varias posiciones
+  posibles, señala una pieza del lote y pulsa Ctrl + F8 antes de treinta
+  segundos. Los plazos solo se comprueban con la siguiente lectura manual.
+• La identidad se estima a partir de las imágenes disponibles. La mochila
+  llena, muchas acciones simultáneas, objetos idénticos, fichas superpuestas,
+  animaciones, HDR y cambios de interfaz pueden producir ambigüedades.
+  Comprueba siempre la ficha antes de reciclar o vender.
+
+PRIMERA INSTALACIÓN
+
+Usa Windows y Python 3.9 o posterior con Tcl/Tk y el lanzador para Windows.
+Para jugar no se necesita Pillow ni abrir la herramienta como administrador.
+En el monitor principal utiliza ventana sin bordes. Si falta la calibración,
+pulsa «Activar y calibrar». Abre la mochila y señala la esquina superior
+izquierda de las casillas. Pulsa Ctrl + F5. Señala la esquina inferior derecha
+de la última casilla y pulsa Ctrl + F6. Deja fuera el marco y la barra de oro.
+Comprueba las líneas turquesas. Si cambias de resolución, reinicia y calibra
+de nuevo si te lo pide. El equipo se localiza respecto a esta cuadrícula.
+
+Si ya usabas Marc-Orden.filter, sigue con el mismo. Para instalarlo desde
+cero, abre la carpeta de filtros desde PoE 2, copia el archivo, actualiza y
+selecciónalo. El amarillo del suelo indica calidad, el celeste engarces y el
+rosa ambas propiedades. El gris ayuda con el orden. Se conserva el minimapa.
+
+LÍMITES Y NORMAS
+
+Marcador lee la pantalla con el juego en primer plano, como máximo una vez
+por pulsación observada. No hay escaneo continuo, automatización del juego,
+acceso a su memoria ni a sus archivos, envío de teclas, clics o conexión a
+la red. El modo Ratón puede leer también al pulsar en combates o menús.
+Mantener una tecla o un botón pulsados no provoca lecturas repetidas.
+Esc y Espacio solo comprueban el cierre cuando la mochila se mostraba o
+había una revisión en curso.
+
+GGG limita las lecturas a una por pulsación manual de tecla. La documentación
+no confirma expresamente el botón del ratón. Su uso es experimental y está
+desactivado la primera vez. Si tienes dudas, elige Teclado. El incumplimiento
+de las normas puede conllevar el cierre de la cuenta. Marcador es independiente
+y no está afiliado ni respaldado por Grinding Gear Games.
+https://www.pathofexile.com/developer/docs
+https://www.pathofexile.com/item-filter/about
+
+Catálogo de formas de las bases de PoE 2 de ExileData, versión 1.0.1.2.2.
+https://docs.exiledata.dev/downloads
+Las pruebas usan capturas locales, simulación de eventos y ventanas de prueba
+en Windows. Queda pendiente la comprobación en partida real.

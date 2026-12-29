@@ -1,0 +1,771 @@
+# Path of Exile 2 | Marc | Clic 2
+# Recuadros originales. Los nombres mantienen el color de la rareza.
+# El haz celeste indica huecos, el amarillo calidad y el rosa ambas propiedades.
+# Una estrella blanca en el minimapa identifica cada objeto resaltado.
+# El resto del botin se muestra con el estilo del juego.
+# El matiz del borde codifica el ancho y la altura del objeto.
+# Gris discreto para registrar piezas sin calidad. Se respeta el texto de rareza.
+
+# Ambas propiedades, varios huecos
+Show
+    Width = 1
+    Height = 1
+    Sockets >= 2
+    Quality >= 1
+    SetFontSize 45
+    SetBorderColor 255 80 181 255
+    SetBackgroundColor 43 8 34 245
+    MinimapIcon 0 White Star
+    PlayEffect Pink
+
+# Ambas propiedades, varios huecos
+Show
+    Width = 1
+    Height = 2
+    Sockets >= 2
+    Quality >= 1
+    SetFontSize 45
+    SetBorderColor 255 103 181 255
+    SetBackgroundColor 43 8 34 245
+    MinimapIcon 0 White Star
+    PlayEffect Pink
+
+# Ambas propiedades, varios huecos
+Show
+    Width = 1
+    Height = 3
+    Sockets >= 2
+    Quality >= 1
+    SetFontSize 45
+    SetBorderColor 255 126 181 255
+    SetBackgroundColor 43 8 34 245
+    MinimapIcon 0 White Star
+    PlayEffect Pink
+
+# Ambas propiedades, varios huecos
+Show
+    Width = 1
+    Height = 4
+    Sockets >= 2
+    Quality >= 1
+    SetFontSize 45
+    SetBorderColor 255 149 181 255
+    SetBackgroundColor 43 8 34 245
+    MinimapIcon 0 White Star
+    PlayEffect Pink
+
+# Ambas propiedades, varios huecos
+Show
+    Width = 2
+    Height = 1
+    Sockets >= 2
+    Quality >= 1
+    SetFontSize 45
+    SetBorderColor 255 80 229 255
+    SetBackgroundColor 43 8 34 245
+    MinimapIcon 0 White Star
+    PlayEffect Pink
+
+# Ambas propiedades, varios huecos
+Show
+    Width = 2
+    Height = 2
+    Sockets >= 2
+    Quality >= 1
+    SetFontSize 45
+    SetBorderColor 255 103 229 255
+    SetBackgroundColor 43 8 34 245
+    MinimapIcon 0 White Star
+    PlayEffect Pink
+
+# Ambas propiedades, varios huecos
+Show
+    Width = 2
+    Height = 3
+    Sockets >= 2
+    Quality >= 1
+    SetFontSize 45
+    SetBorderColor 255 126 229 255
+    SetBackgroundColor 43 8 34 245
+    MinimapIcon 0 White Star
+    PlayEffect Pink
+
+# Ambas propiedades, varios huecos
+Show
+    Width = 2
+    Height = 4
+    Sockets >= 2
+    Quality >= 1
+    SetFontSize 45
+    SetBorderColor 255 149 229 255
+    SetBackgroundColor 43 8 34 245
+    MinimapIcon 0 White Star
+    PlayEffect Pink
+
+# Ambas propiedades, varios huecos
+Show
+    Sockets >= 2
+    Quality >= 1
+    SetFontSize 45
+    SetBorderColor 255 115 205 255
+    SetBackgroundColor 43 8 34 245
+    MinimapIcon 0 White Star
+    PlayEffect Pink
+
+# Ambas propiedades, calidad alta
+Show
+    Width = 1
+    Height = 1
+    Sockets >= 1
+    Quality >= 10
+    SetFontSize 45
+    SetBorderColor 255 80 181 255
+    SetBackgroundColor 43 8 34 245
+    MinimapIcon 0 White Star
+    PlayEffect Pink
+
+# Ambas propiedades, calidad alta
+Show
+    Width = 1
+    Height = 2
+    Sockets >= 1
+    Quality >= 10
+    SetFontSize 45
+    SetBorderColor 255 103 181 255
+    SetBackgroundColor 43 8 34 245
+    MinimapIcon 0 White Star
+    PlayEffect Pink
+
+# Ambas propiedades, calidad alta
+Show
+    Width = 1
+    Height = 3
+    Sockets >= 1
+    Quality >= 10
+    SetFontSize 45
+    SetBorderColor 255 126 181 255
+    SetBackgroundColor 43 8 34 245
+    MinimapIcon 0 White Star
+    PlayEffect Pink
+
+# Ambas propiedades, calidad alta
+Show
+    Width = 1
+    Height = 4
+    Sockets >= 1
+    Quality >= 10
+    SetFontSize 45
+    SetBorderColor 255 149 181 255
+    SetBackgroundColor 43 8 34 245
+    MinimapIcon 0 White Star
+    PlayEffect Pink
+
+# Ambas propiedades, calidad alta
+Show
+    Width = 2
+    Height = 1
+    Sockets >= 1
+    Quality >= 10
+    SetFontSize 45
+    SetBorderColor 255 80 229 255
+    SetBackgroundColor 43 8 34 245
+    MinimapIcon 0 White Star
+    PlayEffect Pink
+
+# Ambas propiedades, calidad alta
+Show
+    Width = 2
+    Height = 2
+    Sockets >= 1
+    Quality >= 10
+    SetFontSize 45
+    SetBorderColor 255 103 229 255
+    SetBackgroundColor 43 8 34 245
+    MinimapIcon 0 White Star
+    PlayEffect Pink
+
+# Ambas propiedades, calidad alta
+Show
+    Width = 2
+    Height = 3
+    Sockets >= 1
+    Quality >= 10
+    SetFontSize 45
+    SetBorderColor 255 126 229 255
+    SetBackgroundColor 43 8 34 245
+    MinimapIcon 0 White Star
+    PlayEffect Pink
+
+# Ambas propiedades, calidad alta
+Show
+    Width = 2
+    Height = 4
+    Sockets >= 1
+    Quality >= 10
+    SetFontSize 45
+    SetBorderColor 255 149 229 255
+    SetBackgroundColor 43 8 34 245
+    MinimapIcon 0 White Star
+    PlayEffect Pink
+
+# Ambas propiedades, calidad alta
+Show
+    Sockets >= 1
+    Quality >= 10
+    SetFontSize 45
+    SetBorderColor 255 115 205 255
+    SetBackgroundColor 43 8 34 245
+    MinimapIcon 0 White Star
+    PlayEffect Pink
+
+# Ambas propiedades
+Show
+    Width = 1
+    Height = 1
+    Sockets >= 1
+    Quality >= 1
+    SetFontSize 39
+    SetBorderColor 255 80 181 255
+    SetBackgroundColor 43 8 34 245
+    MinimapIcon 0 White Star
+    PlayEffect Pink
+
+# Ambas propiedades
+Show
+    Width = 1
+    Height = 2
+    Sockets >= 1
+    Quality >= 1
+    SetFontSize 39
+    SetBorderColor 255 103 181 255
+    SetBackgroundColor 43 8 34 245
+    MinimapIcon 0 White Star
+    PlayEffect Pink
+
+# Ambas propiedades
+Show
+    Width = 1
+    Height = 3
+    Sockets >= 1
+    Quality >= 1
+    SetFontSize 39
+    SetBorderColor 255 126 181 255
+    SetBackgroundColor 43 8 34 245
+    MinimapIcon 0 White Star
+    PlayEffect Pink
+
+# Ambas propiedades
+Show
+    Width = 1
+    Height = 4
+    Sockets >= 1
+    Quality >= 1
+    SetFontSize 39
+    SetBorderColor 255 149 181 255
+    SetBackgroundColor 43 8 34 245
+    MinimapIcon 0 White Star
+    PlayEffect Pink
+
+# Ambas propiedades
+Show
+    Width = 2
+    Height = 1
+    Sockets >= 1
+    Quality >= 1
+    SetFontSize 39
+    SetBorderColor 255 80 229 255
+    SetBackgroundColor 43 8 34 245
+    MinimapIcon 0 White Star
+    PlayEffect Pink
+
+# Ambas propiedades
+Show
+    Width = 2
+    Height = 2
+    Sockets >= 1
+    Quality >= 1
+    SetFontSize 39
+    SetBorderColor 255 103 229 255
+    SetBackgroundColor 43 8 34 245
+    MinimapIcon 0 White Star
+    PlayEffect Pink
+
+# Ambas propiedades
+Show
+    Width = 2
+    Height = 3
+    Sockets >= 1
+    Quality >= 1
+    SetFontSize 39
+    SetBorderColor 255 126 229 255
+    SetBackgroundColor 43 8 34 245
+    MinimapIcon 0 White Star
+    PlayEffect Pink
+
+# Ambas propiedades
+Show
+    Width = 2
+    Height = 4
+    Sockets >= 1
+    Quality >= 1
+    SetFontSize 39
+    SetBorderColor 255 149 229 255
+    SetBackgroundColor 43 8 34 245
+    MinimapIcon 0 White Star
+    PlayEffect Pink
+
+# Ambas propiedades
+Show
+    Sockets >= 1
+    Quality >= 1
+    SetFontSize 39
+    SetBorderColor 255 115 205 255
+    SetBackgroundColor 43 8 34 245
+    MinimapIcon 0 White Star
+    PlayEffect Pink
+
+# Varios huecos para runas
+Show
+    Width = 1
+    Height = 1
+    Sockets >= 2
+    SetFontSize 45
+    SetBorderColor 39 191 255 255
+    SetBackgroundColor 3 26 33 245
+    MinimapIcon 0 White Star
+    PlayEffect Cyan
+
+# Varios huecos para runas
+Show
+    Width = 1
+    Height = 2
+    Sockets >= 2
+    SetFontSize 45
+    SetBorderColor 39 211 255 255
+    SetBackgroundColor 3 26 33 245
+    MinimapIcon 0 White Star
+    PlayEffect Cyan
+
+# Varios huecos para runas
+Show
+    Width = 1
+    Height = 3
+    Sockets >= 2
+    SetFontSize 45
+    SetBorderColor 39 231 255 255
+    SetBackgroundColor 3 26 33 245
+    MinimapIcon 0 White Star
+    PlayEffect Cyan
+
+# Varios huecos para runas
+Show
+    Width = 1
+    Height = 4
+    Sockets >= 2
+    SetFontSize 45
+    SetBorderColor 39 251 255 255
+    SetBackgroundColor 3 26 33 245
+    MinimapIcon 0 White Star
+    PlayEffect Cyan
+
+# Varios huecos para runas
+Show
+    Width = 2
+    Height = 1
+    Sockets >= 2
+    SetFontSize 45
+    SetBorderColor 92 191 255 255
+    SetBackgroundColor 3 26 33 245
+    MinimapIcon 0 White Star
+    PlayEffect Cyan
+
+# Varios huecos para runas
+Show
+    Width = 2
+    Height = 2
+    Sockets >= 2
+    SetFontSize 45
+    SetBorderColor 92 211 255 255
+    SetBackgroundColor 3 26 33 245
+    MinimapIcon 0 White Star
+    PlayEffect Cyan
+
+# Varios huecos para runas
+Show
+    Width = 2
+    Height = 3
+    Sockets >= 2
+    SetFontSize 45
+    SetBorderColor 92 231 255 255
+    SetBackgroundColor 3 26 33 245
+    MinimapIcon 0 White Star
+    PlayEffect Cyan
+
+# Varios huecos para runas
+Show
+    Width = 2
+    Height = 4
+    Sockets >= 2
+    SetFontSize 45
+    SetBorderColor 92 251 255 255
+    SetBackgroundColor 3 26 33 245
+    MinimapIcon 0 White Star
+    PlayEffect Cyan
+
+# Varios huecos para runas
+Show
+    Sockets >= 2
+    SetFontSize 45
+    SetBorderColor 66 236 255 255
+    SetBackgroundColor 3 26 33 245
+    MinimapIcon 0 White Star
+    PlayEffect Cyan
+
+# Un hueco para runas
+Show
+    Width = 1
+    Height = 1
+    Sockets >= 1
+    SetFontSize 39
+    SetBorderColor 39 191 255 255
+    SetBackgroundColor 3 26 33 245
+    MinimapIcon 0 White Star
+    PlayEffect Cyan
+
+# Un hueco para runas
+Show
+    Width = 1
+    Height = 2
+    Sockets >= 1
+    SetFontSize 39
+    SetBorderColor 39 211 255 255
+    SetBackgroundColor 3 26 33 245
+    MinimapIcon 0 White Star
+    PlayEffect Cyan
+
+# Un hueco para runas
+Show
+    Width = 1
+    Height = 3
+    Sockets >= 1
+    SetFontSize 39
+    SetBorderColor 39 231 255 255
+    SetBackgroundColor 3 26 33 245
+    MinimapIcon 0 White Star
+    PlayEffect Cyan
+
+# Un hueco para runas
+Show
+    Width = 1
+    Height = 4
+    Sockets >= 1
+    SetFontSize 39
+    SetBorderColor 39 251 255 255
+    SetBackgroundColor 3 26 33 245
+    MinimapIcon 0 White Star
+    PlayEffect Cyan
+
+# Un hueco para runas
+Show
+    Width = 2
+    Height = 1
+    Sockets >= 1
+    SetFontSize 39
+    SetBorderColor 92 191 255 255
+    SetBackgroundColor 3 26 33 245
+    MinimapIcon 0 White Star
+    PlayEffect Cyan
+
+# Un hueco para runas
+Show
+    Width = 2
+    Height = 2
+    Sockets >= 1
+    SetFontSize 39
+    SetBorderColor 92 211 255 255
+    SetBackgroundColor 3 26 33 245
+    MinimapIcon 0 White Star
+    PlayEffect Cyan
+
+# Un hueco para runas
+Show
+    Width = 2
+    Height = 3
+    Sockets >= 1
+    SetFontSize 39
+    SetBorderColor 92 231 255 255
+    SetBackgroundColor 3 26 33 245
+    MinimapIcon 0 White Star
+    PlayEffect Cyan
+
+# Un hueco para runas
+Show
+    Width = 2
+    Height = 4
+    Sockets >= 1
+    SetFontSize 39
+    SetBorderColor 92 251 255 255
+    SetBackgroundColor 3 26 33 245
+    MinimapIcon 0 White Star
+    PlayEffect Cyan
+
+# Un hueco para runas
+Show
+    Sockets >= 1
+    SetFontSize 39
+    SetBorderColor 66 236 255 255
+    SetBackgroundColor 3 26 33 245
+    MinimapIcon 0 White Star
+    PlayEffect Cyan
+
+# Calidad del 10% o superior
+Show
+    Width = 1
+    Height = 1
+    Quality >= 10
+    SetFontSize 45
+    SetBorderColor 255 183 47 255
+    SetBackgroundColor 34 23 3 245
+    MinimapIcon 0 White Star
+    PlayEffect Yellow
+
+# Calidad del 10% o superior
+Show
+    Width = 1
+    Height = 2
+    Quality >= 10
+    SetFontSize 45
+    SetBorderColor 255 205 47 255
+    SetBackgroundColor 34 23 3 245
+    MinimapIcon 0 White Star
+    PlayEffect Yellow
+
+# Calidad del 10% o superior
+Show
+    Width = 1
+    Height = 3
+    Quality >= 10
+    SetFontSize 45
+    SetBorderColor 255 227 47 255
+    SetBackgroundColor 34 23 3 245
+    MinimapIcon 0 White Star
+    PlayEffect Yellow
+
+# Calidad del 10% o superior
+Show
+    Width = 1
+    Height = 4
+    Quality >= 10
+    SetFontSize 45
+    SetBorderColor 255 249 47 255
+    SetBackgroundColor 34 23 3 245
+    MinimapIcon 0 White Star
+    PlayEffect Yellow
+
+# Calidad del 10% o superior
+Show
+    Width = 2
+    Height = 1
+    Quality >= 10
+    SetFontSize 45
+    SetBorderColor 255 183 94 255
+    SetBackgroundColor 34 23 3 245
+    MinimapIcon 0 White Star
+    PlayEffect Yellow
+
+# Calidad del 10% o superior
+Show
+    Width = 2
+    Height = 2
+    Quality >= 10
+    SetFontSize 45
+    SetBorderColor 255 205 94 255
+    SetBackgroundColor 34 23 3 245
+    MinimapIcon 0 White Star
+    PlayEffect Yellow
+
+# Calidad del 10% o superior
+Show
+    Width = 2
+    Height = 3
+    Quality >= 10
+    SetFontSize 45
+    SetBorderColor 255 227 94 255
+    SetBackgroundColor 34 23 3 245
+    MinimapIcon 0 White Star
+    PlayEffect Yellow
+
+# Calidad del 10% o superior
+Show
+    Width = 2
+    Height = 4
+    Quality >= 10
+    SetFontSize 45
+    SetBorderColor 255 249 94 255
+    SetBackgroundColor 34 23 3 245
+    MinimapIcon 0 White Star
+    PlayEffect Yellow
+
+# Calidad del 10% o superior
+Show
+    Quality >= 10
+    SetFontSize 45
+    SetBorderColor 255 217 70 255
+    SetBackgroundColor 34 23 3 245
+    MinimapIcon 0 White Star
+    PlayEffect Yellow
+
+# Calidad del 1% al 9%
+Show
+    Width = 1
+    Height = 1
+    Quality >= 1
+    SetFontSize 39
+    SetBorderColor 255 183 47 255
+    SetBackgroundColor 34 23 3 245
+    MinimapIcon 0 White Star
+    PlayEffect Yellow
+
+# Calidad del 1% al 9%
+Show
+    Width = 1
+    Height = 2
+    Quality >= 1
+    SetFontSize 39
+    SetBorderColor 255 205 47 255
+    SetBackgroundColor 34 23 3 245
+    MinimapIcon 0 White Star
+    PlayEffect Yellow
+
+# Calidad del 1% al 9%
+Show
+    Width = 1
+    Height = 3
+    Quality >= 1
+    SetFontSize 39
+    SetBorderColor 255 227 47 255
+    SetBackgroundColor 34 23 3 245
+    MinimapIcon 0 White Star
+    PlayEffect Yellow
+
+# Calidad del 1% al 9%
+Show
+    Width = 1
+    Height = 4
+    Quality >= 1
+    SetFontSize 39
+    SetBorderColor 255 249 47 255
+    SetBackgroundColor 34 23 3 245
+    MinimapIcon 0 White Star
+    PlayEffect Yellow
+
+# Calidad del 1% al 9%
+Show
+    Width = 2
+    Height = 1
+    Quality >= 1
+    SetFontSize 39
+    SetBorderColor 255 183 94 255
+    SetBackgroundColor 34 23 3 245
+    MinimapIcon 0 White Star
+    PlayEffect Yellow
+
+# Calidad del 1% al 9%
+Show
+    Width = 2
+    Height = 2
+    Quality >= 1
+    SetFontSize 39
+    SetBorderColor 255 205 94 255
+    SetBackgroundColor 34 23 3 245
+    MinimapIcon 0 White Star
+    PlayEffect Yellow
+
+# Calidad del 1% al 9%
+Show
+    Width = 2
+    Height = 3
+    Quality >= 1
+    SetFontSize 39
+    SetBorderColor 255 227 94 255
+    SetBackgroundColor 34 23 3 245
+    MinimapIcon 0 White Star
+    PlayEffect Yellow
+
+# Calidad del 1% al 9%
+Show
+    Width = 2
+    Height = 4
+    Quality >= 1
+    SetFontSize 39
+    SetBorderColor 255 249 94 255
+    SetBackgroundColor 34 23 3 245
+    MinimapIcon 0 White Star
+    PlayEffect Yellow
+
+# Calidad del 1% al 9%
+Show
+    Quality >= 1
+    SetFontSize 39
+    SetBorderColor 255 217 70 255
+    SetBackgroundColor 34 23 3 245
+    MinimapIcon 0 White Star
+    PlayEffect Yellow
+
+# Grupos apilables de moneda
+Show
+    Width = 1
+    Height = 1
+    StackSize >= 2
+    SetBorderColor 68 81 119 255
+
+# Sin calidad ni huecos, 1x1
+Show
+    Width = 1
+    Height = 1
+    SetBorderColor 78 65 52 255
+
+# Sin calidad ni huecos, 1x2
+Show
+    Width = 1
+    Height = 2
+    SetBorderColor 97 84 71 255
+
+# Sin calidad ni huecos, 1x3
+Show
+    Width = 1
+    Height = 3
+    SetBorderColor 116 103 90 255
+
+# Sin calidad ni huecos, 1x4
+Show
+    Width = 1
+    Height = 4
+    SetBorderColor 135 122 109 255
+
+# Sin calidad ni huecos, 2x1
+Show
+    Width = 2
+    Height = 1
+    SetBorderColor 52 65 78 255
+
+# Sin calidad ni huecos, 2x2
+Show
+    Width = 2
+    Height = 2
+    SetBorderColor 71 84 97 255
+
+# Sin calidad ni huecos, 2x3
+Show
+    Width = 2
+    Height = 3
+    SetBorderColor 90 103 116 255
+
+# Sin calidad ni huecos, 2x4
+Show
+    Width = 2
+    Height = 4
+    SetBorderColor 109 122 135 255
+
+# Mostrar tambien el resto del botin
+Show
